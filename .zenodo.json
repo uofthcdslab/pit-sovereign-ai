@@ -1,0 +1,192 @@
+{
+  "title": "Public Interest Technology for Sovereign AI",
+  "upload_type": "lesson",
+  "description": "<p><strong>Public Interest Technology for Sovereign AI</strong> is an open teaching module, released under CC BY 4.0, for a single 90-minute undergraduate class. Students use a generative AI tool to summarize a fictional child protection case file, check every sentence of the summary against the record, identify what the summary leaves out and write a corrected version. The module requires no programming and suits undergraduate courses across the disciplines. Its instructor notes are written so that a graduate student instructor or teaching assistant can teach the session with about an hour of preparation, and versions for 50-minute and two-hour sessions are included. Instructors are welcome to teach it as it is, adapt it and share their adaptations.</p><p><strong>Context.</strong> Canada's sovereign compute measures determine where AI systems run and who owns the hardware. AI is already widespread in Canadian public services, from the more than 400 systems in the Government of Canada's AI Register, of which Microsoft is the largest single supplier, to visa triage, child welfare casework and homelessness services. The module takes up the question these measures leave open, of who checks what a model writes into a public record and who is accountable for it.</p><p><strong>Learning outcomes.</strong> On completion of the module, students will be able to</p><ol><li>explain why control of computing infrastructure does not determine who is accountable for what a generative AI system writes into a public record;</li><li>check a generated summary against its source record and label each sentence Supported, Changed or Unsupported, citing the entries used;</li><li>identify omissions that would change the decision a summary is meant to inform;</li><li>describe a record of the check that another person could audit.</li></ol><p><strong>Materials.</strong></p><ul><li>A 27-slide deck (PPTX and PDF) with speaker notes and three in-class activities.</li><li>Instructor notes (DOCX and PDF) with the pedagogical design, an alignment table, a timed run sheet, preparation steps, guidance during class and answer keys.</li><li>A group or individual exit ticket with the 14-entry case file, an example summary and a one-slide submission template.</li><li>An optional five-item individual exit ticket as DOCX, PDF, CSV and a QTI 1.2 package for Canvas and Quercus.</li></ul><p><strong>Using the module.</strong> Start with the instructor notes. The activity works with any generative AI chat tool that accepts pasted text, and the host instructor chooses the tool. The materials use Microsoft Copilot Chat as the example, and classes without a tool work from the example summary.</p><p><strong>Foundations.</strong> The concepts are drawn from <em>Human-Centered Data Science: An Introduction</em> (MIT Press, 2022). The pedagogical design follows the HCDS Pedagogy Toolkit and draws on research on the gradual release of responsibility, worked examples, peer discussion, formative assessment and constructive alignment. The case and the argument about accountability draw on the HCDS Lab's research on AI in public services, including its analysis of the Government of Canada's AI Register and its work on the accuracy trap. Please cite the module together with the textbook and the toolkit.</p><p>Developed in the Human-Centered Data Science Lab, Faculty of Information, University of Toronto, with the support of a Generative AI Module Design Award from the Centre for Analytics and Artificial Intelligence Engineering (Carte), funded by the Cognizant Generative AI Training Donation.</p>",
+  "creators": [
+    {
+      "name": "Guha, Shion",
+      "affiliation": "Faculty of Information, University of Toronto",
+      "orcid": "0000-0003-0073-2378"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "generative AI",
+    "AI literacy",
+    "AI education",
+    "teaching module",
+    "lesson plan",
+    "open educational resources",
+    "OER",
+    "undergraduate teaching",
+    "exit ticket",
+    "public interest technology",
+    "sovereign AI",
+    "responsible AI",
+    "AI governance",
+    "algorithmic accountability",
+    "accuracy trap",
+    "human-centered data science",
+    "public sector",
+    "digital government",
+    "Canada",
+    "child welfare",
+    "large language models",
+    "hallucination",
+    "Microsoft Copilot"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18092859",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "9780262543217",
+      "relation": "references",
+      "scheme": "isbn"
+    },
+    {
+      "identifier": "10.1145/22949.22950",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3770761.3777231",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3313831.3376229",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3476089",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3491102.3517742",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3544548.3581308",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3616473",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3772318.3790297",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3805689.3812336",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2403.05573",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3613904.3642392",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3706598.3713232",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3811242.3819106",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3613904.3642738",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3613904.3642451",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3805689.3812293",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2608.11491",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.18077990",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.18653842",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF00138871",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0361-476X(83)90019-X",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3102/00346543070002181",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1126/science.1165919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/0969595980050102",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1111/j.1467-9280.2006.01693.x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.18653/v1/2020.acl-main.173",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1177/0018720810376055",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3313831.3376727",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "The module was developed with the support of a Generative AI Module Design Award from the Centre for Analytics and Artificial Intelligence Engineering (Carte), University of Toronto, funded by the Cognizant Generative AI Training Donation."
+}

@@ -1,0 +1,581 @@
+cff-version: 1.2.0
+message: "If you use or adapt this module, please cite it together with the textbook and the HCDS Pedagogy Toolkit on which it draws, as listed below."
+title: "Public Interest Technology for Sovereign AI"
+abstract: >-
+  An open teaching module for a single 90-minute undergraduate class in which students use a generative AI
+  tool to summarize a fictional child protection case file, check every sentence against the record,
+  identify omissions and write a corrected summary. It comprises a 27-slide deck with speaker notes and
+  three in-class activities, instructor notes with answer keys, a group or individual exit ticket with a
+  one-slide template, and an optional five-item individual exit ticket with a QTI package. No programming
+  is required. Its pedagogical design follows the HCDS Pedagogy Toolkit.
+authors:
+  - family-names: Guha
+    given-names: Shion
+    affiliation: "Faculty of Information, University of Toronto"
+    orcid: "https://orcid.org/0000-0003-0073-2378"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+repository-code: "https://github.com/uofthcdslab/pit-sovereign-ai"
+keywords:
+  - "generative AI"
+  - "AI literacy"
+  - "AI education"
+  - "teaching module"
+  - "lesson plan"
+  - "open educational resources"
+  - "OER"
+  - "undergraduate teaching"
+  - "exit ticket"
+  - "public interest technology"
+  - "sovereign AI"
+  - "responsible AI"
+  - "AI governance"
+  - "algorithmic accountability"
+  - "accuracy trap"
+  - "human-centered data science"
+  - "public sector"
+  - "digital government"
+  - "Canada"
+  - "child welfare"
+  - "large language models"
+  - "hallucination"
+  - "Microsoft Copilot"
+references:
+  - type: book
+    title: "Human-Centered Data Science: An Introduction"
+    authors:
+      - family-names: Aragon
+        given-names: Cecilia
+      - family-names: Guha
+        given-names: Shion
+      - family-names: Kogan
+        given-names: Marina
+      - family-names: Muller
+        given-names: Michael
+      - family-names: Neff
+        given-names: Gina
+    publisher:
+      name: "MIT Press"
+    year: 2022
+  - type: software
+    title: "HCDS Pedagogy Toolkit"
+    authors:
+      - family-names: Guha
+        given-names: Shion
+      - family-names: Chui
+        given-names: Victoria
+      - family-names: Silver
+        given-names: M.
+      - family-names: Irfan
+        given-names: M.
+    doi: 10.5281/zenodo.18092859
+    year: 2025
+  - type: conference-paper
+    title: "Integrating Human-Centered Data Science into Computing Education: Insights from Semi-Structured Interviews"
+    authors:
+      - family-names: "Chui"
+        given-names: "Victoria"
+      - family-names: "McConvey"
+        given-names: "Kelly"
+      - family-names: "Chui"
+        given-names: "Daniel"
+      - family-names: "Bernstein"
+        given-names: "Malayna"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    collection-title: "Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2 (SIGCSE TS 2026)"
+    doi: 10.1145/3770761.3777231
+  - type: unpublished
+    title: "Embedded Human-Centered Data Science in a Graduate Programming Course: A Framework and Case Study"
+    authors:
+      - family-names: "Chui"
+        given-names: "Victoria"
+      - family-names: "McConvey"
+        given-names: "Kelly"
+      - family-names: "Chui"
+        given-names: "Daniel"
+      - family-names: "Bernstein"
+        given-names: "Malayna"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    notes: "Manuscript under review"
+  - type: unpublished
+    title: "Teaching Human-Centered Data Science When There Is No Room in the Syllabus"
+    authors:
+      - family-names: "Chui"
+        given-names: "Victoria"
+      - family-names: "Silver"
+        given-names: "Mara"
+      - family-names: "Irfan"
+        given-names: "Mohammed"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    notes: "Manuscript under review"
+  - type: generic
+    title: "Module 4: Fairness, Non-Discrimination, and Inclusion in AI"
+    authors:
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    collection-title: "Global MOOC on the Ethics of AI"
+    publisher:
+      name: "UNESCO and LG AI Research"
+  - type: conference-paper
+    title: "A Human-Centered Review of Algorithms used within the U.S. Child Welfare System"
+    authors:
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Badillo-Urquiola"
+        given-names: "Karla"
+      - family-names: "Wisniewski"
+        given-names: "Pamela J."
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2020
+    collection-title: "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3313831.3376229
+  - type: article
+    title: "A Framework of High-Stakes Algorithmic Decision-Making for the Public Sector Developed through a Case Study of Child-Welfare"
+    authors:
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Badillo-Urquiola"
+        given-names: "Karla"
+      - family-names: "Wisniewski"
+        given-names: "Pamela J."
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2021
+    journal: "Proceedings of the ACM on Human-Computer Interaction"
+    volume: 5
+    issue: "CSCW2"
+    doi: 10.1145/3476089
+  - type: conference-paper
+    title: "Unpacking Invisible Work Practices, Constraints, and Latent Power Relationships in Child Welfare through Casenote Analysis"
+    authors:
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Moon"
+        given-names: "Erina"
+      - family-names: "Shehata"
+        given-names: "Dahlia"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2022
+    collection-title: "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3491102.3517742
+  - type: conference-paper
+    title: "Rethinking \"Risk\" in Algorithmic Systems Through A Computational Narrative Analysis of Casenotes in Child-Welfare"
+    authors:
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Chaurasia"
+        given-names: "Aryan"
+      - family-names: "Guan"
+        given-names: "Yixin"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2023
+    collection-title: "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3544548.3581308
+  - type: article
+    title: "Algorithmic Harms in Child Welfare: Uncertainties in Practice, Organization, and Street-level Decision-making"
+    authors:
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2024
+    journal: "ACM Journal on Responsible Computing"
+    volume: 1
+    issue: "1"
+    doi: 10.1145/3616473
+  - type: conference-paper
+    title: "The Promises and Perils of using LLMs for Effective Public Services"
+    authors:
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Tamura"
+        given-names: "Matthew"
+      - family-names: "Zhai"
+        given-names: "Angelina"
+      - family-names: "Habib"
+        given-names: "Nuzaira"
+      - family-names: "Shirazi"
+        given-names: "Behnaz"
+      - family-names: "Kassam"
+        given-names: "Altaf"
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    collection-title: "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3772318.3790297
+  - type: conference-paper
+    title: "Bureaucratic Silences: What the Canadian AI Register Reveals, Omits, and Obscures"
+    authors:
+      - family-names: "Das"
+        given-names: "Dipto"
+      - family-names: "Tessono"
+        given-names: "Christelle"
+      - family-names: "Ahmed"
+        given-names: "Syed Ishtiaque"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    collection-title: "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency"
+    doi: 10.1145/3805689.3812336
+  - type: conference-paper
+    title: "Beyond Predictive Algorithms in Child Welfare"
+    authors:
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Maharaj"
+        given-names: "Tegan"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2024
+    collection-title: "Proceedings of Graphics Interface 2024"
+    doi: 10.48550/arXiv.2403.05573
+  - type: conference-paper
+    title: "A Human-Centered Review of Algorithms in Homelessness Research"
+    authors:
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2024
+    collection-title: "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3613904.3642392
+  - type: conference-paper
+    title: "The Datafication of Care in Public Homelessness Services"
+    authors:
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Das"
+        given-names: "Dipto"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2025
+    collection-title: "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3706598.3713232
+  - type: conference-paper
+    title: "\"Is This Not Enough?\": Asymmetries in Institutional Accountability and Collective Sensemaking in the Case of Canada's Algorithmic Visa Triage System"
+    authors:
+      - family-names: "Das"
+        given-names: "Dipto"
+      - family-names: "Tamura"
+        given-names: "Matthew"
+      - family-names: "Ahmed"
+        given-names: "Syed Ishtiaque"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    collection-title: "Proceedings of the ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies"
+    doi: 10.1145/3811242.3819106
+  - type: conference-paper
+    title: "Are We Asking the Right Questions?: Designing for Community Stakeholders' Interactions with AI in Policing"
+    authors:
+      - family-names: "Haque"
+        given-names: "Md Romael"
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Weathington"
+        given-names: "Katy"
+      - family-names: "Chudzik"
+        given-names: "Joseph"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2024
+    collection-title: "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3613904.3642738
+  - type: conference-paper
+    title: "\"This is not a data problem\": Algorithms and Power in Public Higher Education in Canada"
+    authors:
+      - family-names: "McConvey"
+        given-names: "Kelly"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2024
+    collection-title: "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems"
+    doi: 10.1145/3613904.3642451
+  - type: conference-paper
+    title: "The Paradox of Prioritization in Public Sector Algorithms"
+    authors:
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    collection-title: "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency"
+    doi: 10.1145/3805689.3812293
+  - type: conference-paper
+    title: "The Accuracy Trap: Structural Scarcity Amplifies Relative Inequality in Algorithmic Allocation"
+    authors:
+      - family-names: "Moon"
+        given-names: "Erina Seh-Young"
+      - family-names: "Tamura"
+        given-names: "Matthew"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2027
+    collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+    doi: 10.48550/arXiv.2608.11491
+    notes: "Accepted to AAAI-27; to appear. Preprint arXiv:2608.11491."
+  - type: generic
+    title: "ADMAPS Lifecycle Checklist (v1)"
+    authors:
+      - family-names: "Saxena"
+        given-names: "Devansh"
+      - family-names: "Badillo-Urquiola"
+        given-names: "Karla"
+      - family-names: "Wisniewski"
+        given-names: "Pamela"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2025
+    doi: 10.5281/zenodo.18077990
+  - type: generic
+    title: "Reasoning about Reasoning (RaR): A Worksheet for Reflective Use of LLM Reasoning in HCI"
+    authors:
+      - family-names: "Kommiya Mothilal"
+        given-names: "Ramaravind"
+      - family-names: "Zhang"
+        given-names: "S."
+      - family-names: "Ahmed"
+        given-names: "Syed Ishtiaque"
+      - family-names: "Guha"
+        given-names: "Shion"
+    year: 2026
+    doi: 10.5281/zenodo.18653842
+  - type: article
+    title: "Enhancing teaching through constructive alignment"
+    authors:
+      - family-names: "Biggs"
+        given-names: "J."
+    journal: "Higher Education"
+    volume: 32
+    issue: 3
+    start: 347
+    end: 364
+    year: 1996
+    doi: 10.1007/BF00138871
+  - type: article
+    title: "The instruction of reading comprehension"
+    authors:
+      - family-names: "Pearson"
+        given-names: "P. D."
+      - family-names: "Gallagher"
+        given-names: "M. C."
+    journal: "Contemporary Educational Psychology"
+    volume: 8
+    issue: 3
+    start: 317
+    end: 344
+    year: 1983
+    doi: 10.1016/0361-476X(83)90019-X
+  - type: article
+    title: "Learning from examples: Instructional principles from the worked examples research"
+    authors:
+      - family-names: "Atkinson"
+        given-names: "R. K."
+      - family-names: "Derry"
+        given-names: "S. J."
+      - family-names: "Renkl"
+        given-names: "A."
+      - family-names: "Wortham"
+        given-names: "D."
+    journal: "Review of Educational Research"
+    volume: 70
+    issue: 2
+    start: 181
+    end: 214
+    year: 2000
+    doi: 10.3102/00346543070002181
+  - type: article
+    title: "Why peer discussion improves student performance on in-class concept questions"
+    authors:
+      - family-names: "Smith"
+        given-names: "M. K."
+      - family-names: "Wood"
+        given-names: "W. B."
+      - family-names: "Adams"
+        given-names: "W. K."
+      - family-names: "Wieman"
+        given-names: "C."
+      - family-names: "Knight"
+        given-names: "J. K."
+      - family-names: "Guild"
+        given-names: "N."
+      - family-names: "Su"
+        given-names: "T. T."
+    journal: "Science"
+    volume: 323
+    issue: 5910
+    start: 122
+    end: 124
+    year: 2009
+    doi: 10.1126/science.1165919
+  - type: article
+    title: "Assessment and classroom learning"
+    authors:
+      - family-names: "Black"
+        given-names: "P."
+      - family-names: "Wiliam"
+        given-names: "D."
+    journal: "Assessment in Education: Principles, Policy & Practice"
+    volume: 5
+    issue: 1
+    start: 7
+    end: 74
+    year: 1998
+    doi: 10.1080/0969595980050102
+  - type: article
+    title: "Test-enhanced learning: Taking memory tests improves long-term retention"
+    authors:
+      - family-names: "Roediger"
+        given-names: "H. L."
+        name-suffix: "III"
+      - family-names: "Karpicke"
+        given-names: "J. D."
+    journal: "Psychological Science"
+    volume: 17
+    issue: 3
+    start: 249
+    end: 255
+    year: 2006
+    doi: 10.1111/j.1467-9280.2006.01693.x
+  - type: report
+    title: "The case for authentic assessment"
+    authors:
+      - family-names: "Wiggins"
+        given-names: "G."
+    institution:
+      name: "ERIC Clearinghouse on Tests, Measurement, and Evaluation"
+    number: "ED328611"
+    year: 1990
+    month: 12
+  - type: conference-paper
+    title: "On faithfulness and factuality in abstractive summarization"
+    authors:
+      - family-names: "Maynez"
+        given-names: "J."
+      - family-names: "Narayan"
+        given-names: "S."
+      - family-names: "Bohnet"
+        given-names: "B."
+      - family-names: "McDonald"
+        given-names: "R."
+    collection-title: "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics"
+    publisher:
+      name: "Association for Computational Linguistics"
+    start: 1906
+    end: 1919
+    year: 2020
+    doi: 10.18653/v1/2020.acl-main.173
+  - type: article
+    title: "Complacency and bias in human use of automation: An attentional integration"
+    authors:
+      - family-names: "Parasuraman"
+        given-names: "R."
+      - family-names: "Manzey"
+        given-names: "D. H."
+    journal: "Human Factors"
+    volume: 52
+    issue: 3
+    start: 381
+    end: 410
+    year: 2010
+    doi: 10.1177/0018720810376055
+  - type: conference-paper
+    title: "What is AI literacy? Competencies and design considerations"
+    authors:
+      - family-names: "Long"
+        given-names: "D."
+      - family-names: "Magerko"
+        given-names: "B."
+    collection-title: "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems"
+    publisher:
+      name: "ACM"
+    start: 1
+    end: 16
+    year: 2020
+    doi: 10.1145/3313831.3376727
+  - type: article
+    title: "Automating the Design of Graphical Presentations of Relational Information"
+    authors:
+      - family-names: "Mackinlay"
+        given-names: "Jock"
+    journal: "ACM Transactions on Graphics"
+    volume: 5
+    issue: "2"
+    start: 110
+    end: 141
+    year: 1986
+    doi: 10.1145/22949.22950
+  - type: generic
+    title: "Prime Minister Carney launches AI for All: Canada's new national artificial intelligence strategy"
+    authors:
+      - name: "Prime Minister of Canada"
+    year: 2026
+    url: "https://www.pm.gc.ca/en/news/news-releases/2026/06/04/prime-minister-carney-launches-ai-all-canadas-new-national-artificial"
+  - type: generic
+    title: "Canada's National Artificial Intelligence Strategy: AI for All"
+    authors:
+      - name: "Innovation, Science and Economic Development Canada"
+    year: 2026
+    url: "https://ised-isde.canada.ca/site/ised/en/canadas-national-artificial-intelligence-strategy-ai-all"
+  - type: generic
+    title: "AI Sovereign Compute Infrastructure Program"
+    authors:
+      - name: "Innovation, Science and Economic Development Canada"
+    year: 2026
+    url: "https://ised-isde.canada.ca/site/ised/en/ai-sovereign-compute-infrastructure-program"
+  - type: generic
+    title: "Enabling Large-Scale Sovereign AI Data Centres"
+    authors:
+      - name: "Innovation, Science and Economic Development Canada"
+    year: 2026
+    url: "https://ised-isde.canada.ca/site/ised/en/enabling-large-scale-sovereign-ai-data-centres"
+  - type: generic
+    title: "Generative Artificial Intelligence in the Classroom: FAQ's"
+    authors:
+      - name: "Office of the Vice-Provost, Teaching and Learning, University of Toronto"
+    year: 2024
+    url: "https://viceprovostundergrad.utoronto.ca/?p=19012"
+  - type: generic
+    title: "Microsoft Copilot Chat"
+    authors:
+      - name: "Centre for Teaching Support & Innovation, University of Toronto"
+    year: 2026
+    url: "https://teaching.utoronto.ca/tool-guides/microsoft-copilot/"
+  - type: generic
+    title: "AI Kitchen"
+    authors:
+      - name: "University of Toronto"
+    year: 2026
+    url: "https://ai.utoronto.ca/tools-and-training/ai-kitchen/"
+preferred-citation:
+  type: generic
+  title: "Public Interest Technology for Sovereign AI"
+  authors:
+    - family-names: Guha
+      given-names: Shion
+      affiliation: "Faculty of Information, University of Toronto"
+      orcid: "https://orcid.org/0000-0003-0073-2378"
+  year: 2026
+  version: "1.0.0"
+  institution:
+    name: "Faculty of Information, University of Toronto"
+  notes: "Teaching module"
