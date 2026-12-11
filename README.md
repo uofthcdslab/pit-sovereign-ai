@@ -1,5 +1,7 @@
 # Public Interest Technology for Sovereign AI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074976.svg)](https://doi.org/10.5281/zenodo.25074976)
+
 A free teaching module for one 90-minute undergraduate class in any discipline, released under CC BY 4.0. Students use a generative AI tool to summarize a fictional child protection case file, check every sentence against the record, find what the summary leaves out and write a corrected version. No programming is needed, and a graduate student instructor or teaching assistant can teach the session from these materials with about an hour of preparation.
 
 You are welcome to teach it as it is, adapt it for your course and share what you make.
@@ -26,6 +28,7 @@ On completion of the module, students will be able to
 ## Teach this module
 
 - **Start here.** Read the [instructor notes](instructor-notes/pit-sovereign-ai_instructor-notes.pdf), then the [slides](slides/pit-sovereign-ai_slides.pdf). The notes contain the timed run sheet, preparation steps, guidance during class and the answer keys.
+- **Download.** Get the latest release from [Zenodo](https://doi.org/10.5281/zenodo.25074976) or this repository's Releases page, or use the green Code button to download everything as a zip.
 - **Time.** One 90-minute class. The notes include 50-minute and two-hour versions.
 - **AI tool.** Any generative AI chat tool that accepts pasted text will work. The host instructor chooses the tool and agrees to its use in the session. The materials use Microsoft Copilot Chat as the example, and classes without a tool work from the example summary in the exit ticket sheet.
 - **Before class.** Post the [exit ticket sheet](assignment/pit-sovereign-ai_group-exit-ticket.pdf), the [case file](assignment/case-file-26-0418.txt) and the [one-slide template](assignment/exit-ticket-slide-template.pptx) on the course site, and run the prompt twice in the chosen tool.
@@ -53,7 +56,7 @@ CC BY 4.0 lets you copy, adapt and redistribute the materials, including for com
 
 ## Cite this module
 
-Guha, S. 2026. *Public Interest Technology for Sovereign AI*. Teaching module, version 1.0.0. Faculty of Information, University of Toronto. Zenodo.
+Guha, S. 2026. *Public Interest Technology for Sovereign AI*. Teaching module. Faculty of Information, University of Toronto. Zenodo. https://doi.org/10.5281/zenodo.25074976
 
 Please also cite the textbook and the toolkit on which the module draws.
 

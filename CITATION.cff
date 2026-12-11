@@ -13,8 +13,10 @@ authors:
     given-names: Shion
     affiliation: "Faculty of Information, University of Toronto"
     orcid: "https://orcid.org/0000-0003-0073-2378"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-11"
+doi: 10.5281/zenodo.25074976
+url: "https://doi.org/10.5281/zenodo.25074976"
 license: CC-BY-4.0
 repository-code: "https://github.com/uofthcdslab/pit-sovereign-ai"
 keywords:
@@ -575,7 +577,9 @@ preferred-citation:
       affiliation: "Faculty of Information, University of Toronto"
       orcid: "https://orcid.org/0000-0003-0073-2378"
   year: 2026
-  version: "1.0.0"
+  version: "1.0.1"
+  doi: 10.5281/zenodo.25074976
+  url: "https://doi.org/10.5281/zenodo.25074976"
   institution:
     name: "Faculty of Information, University of Toronto"
   notes: "Teaching module"
